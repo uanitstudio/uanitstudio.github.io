@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Персональные рекомендации по выбору AI-инструментов для разработки. Найдите идеальное решение для вашего уровня и задач.">
+    <title>Рекомендации по выбору инструментов Vibe Coding 2025-2026</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Vibe Coding</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="tools.html">Инструменты</a></li>
+                <li><a href="comparison.html">Сравнение</a></li>
+                <li><a href="recommendations.html" class="active">Рекомендации</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <span class="page-badge">Персональные рекомендации</span>
+                <h1>Какой инструмент выбрать?</h1>
+                <p>Найдите идеальное решение для вашего уровня, задач и бюджета</p>
+                
+                <!-- Quick Selector -->
+                <div class="quick-selector">
+                    <div class="selector-group">
+                        <label>Ваш уровень:</label>
+                        <select id="levelSelect">
+                            <option value="">Выберите уровень...</option>
+                            <option value="beginner">Начинающий</option>
+                            <option value="intermediate">Средний</option>
+                            <option value="advanced">Продвинутый</option>
+                            <option value="enterprise">Enterprise</option>
+                        </select>
+                    </div>
+                    <div class="selector-group">
+                        <label>Тип работы:</label>
+                        <select id="workTypeSelect">
+                            <option value="">Выберите тип...</option>
+                            <option value="frontend">Frontend разработка</option>
+                            <option value="backend">Backend разработка</option>
+                            <option value="fullstack">Full-stack разработка</option>
+                            <option value="mobile">Mobile разработка</option>
+                            <option value="data">Data Engineering</option>
+                            <option value="devops">DevOps/SRE</option>
+                        </select>
+                    </div>
+                    <div class="selector-group">
+                        <label>Бюджет:</label>
+                        <select id="budgetSelect">
+                            <option value="">Выберите бюджет...</option>
+                            <option value="free">Бесплатно</option>
+                            <option value="low">До $20/мес</option>
+                            <option value="medium">$20-100/мес</option>
+                            <option value="high">$100+/мес</option>
+                            <option value="enterprise">Enterprise</option>
+                        </select>
+                    </div>
+                    <button id="getRecommendation" class="btn btn-primary">Получить рекомендации</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Beginner Section -->
+        <section id="beginners" class="section recommendation-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">👶 Для начинающих</span>
+                    <h2 class="section-title">Начните свой путь в Vibe Coding</h2>
+                    <p>Инструменты, которые помогут вам создать первое приложение без опыта программирования</p>
+                </div>
+                
+                <div class="recommendation-cards">
+                    <div class="rec-card primary">
+                        <div class="rec-badge">🥇 Лучший выбор</div>
+                        <div class="rec-icon">💖</div>
+                        <h3>Lovable</h3>
+                        <p>Самый простой и интуитивный интерфейс для создания полноценных веб-приложений.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Сложность:</span>
+                                <span class="value">⭐☆☆☆☆</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">$20/мес</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Время до результата:</span>
+                                <span class="value">Минуты</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Плюсы</h4>
+                            <ul>
+                                <li>Очень простой интерфейс</li>
+                                <li>Быстрый старт</li>
+                                <li>Готовый деплой</li>
+                                <li>Поддержка сообщества</li>
+                            </ul>
+                        </div>
+                        <a href="https://lovable.dev/" target="_blank" class="btn btn-primary">Попробовать →</a>
+                    </div>
+
+                    <div class="rec-card">
+                        <div class="rec-icon">⚫</div>
+                        <h3>Bolt.new</h3>
+                        <p>Collaborative разработка в браузере с возможностью учиться вместе с другими.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Сложность:</span>
+                                <span class="value">⭐⭐☆☆☆</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">Token-based</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Время до результата:</span>
+                                <span class="value">Минуты</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Плюсы</h4>
+                            <ul>
+                                <li>Real-time collaboration</li>
+                                <li>Много интеграций</li>
+                                <li>Готовый стек</li>
+                            </ul>
+                        </div>
+                        <a href="https://bolt.new/" target="_blank" class="btn btn-secondary">Попробовать →</a>
+                    </div>
+
+                    <div class="rec-card">
+                        <div class="rec-icon">📱</div>
+                        <h3>Glide</h3>
+                        <p>Создание мобильных приложений из данных (Airtable, Google Sheets) без кода.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Сложность:</span>
+                                <span class="value">⭐☆☆☆☆</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">Free / Paid</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Время до результата:</span>
+                                <span class="value">Минуты</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Плюсы</h4>
+                            <ul>
+                                <li>Мобильные приложения</li>
+                                <li>Data-driven</li>
+                                <li>AI Generator</li>
+                            </ul>
+                        </div>
+                        <a href="https://glideapps.com/" target="_blank" class="btn btn-secondary">Попробовать →</a>
+                    </div>
+                </div>
+
+                <div class="beginner-tips">
+                    <h3>💡 Советы для начинающих</h3>
+                    <div class="tips-grid">
+                        <div class="tip">
+                            <span class="tip-number">1</span>
+                            <p>Начните с простого проекта — лендинг или TODO-приложение</p>
+                        </div>
+                        <div class="tip">
+                            <span class="tip-number">2</span>
+                            <p>Изучайте сгенерированный код — это лучший способ научиться</p>
+                        </div>
+                        <div class="tip">
+                            <span class="tip-number">3</span>
+                            <p>Не бойтесь экспериментировать и задавать вопросы AI</p>
+                        </div>
+                        <div class="tip">
+                            <span class="tip-number">4</span>
+                            <p>Документируйте свой процесс — это пригодится в будущем</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intermediate Section -->
+        <section id="intermediate" class="section recommendation-section alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">👨‍💻 Для среднего уровня</span>
+                    <h2 class="section-title">Расширьте свои возможности</h2>
+                    <p>Инструменты для разработчиков с опытом, желающих повысить продуктивность</p>
+                </div>
+                
+                <div class="recommendation-cards">
+                    <div class="rec-card primary">
+                        <div class="rec-badge">🥇 Лучший выбор</div>
+                        <div class="rec-icon">⚡</div>
+                        <h3>Cursor</h3>
+                        <p>Профессиональный AI IDE, который заменит ваш текущий редактор и увеличит продуктивность в 10 раз.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Сложность:</span>
+                                <span class="value">⭐⭐⭐☆☆</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">Free / $20/мес</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Прирост продуктивности:</span>
+                                <span class="value">10x</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Почему Cursor?</h4>
+                            <ul>
+                                <li>Полная замена VS Code</li>
+                                <li>Composer для сложных задач</li>
+                                <li>Agent Mode для автономной работы</li>
+                                <li>Индексация проекта</li>
+                            </ul>
+                        </div>
+                        <a href="https://cursor.com/" target="_blank" class="btn btn-primary">Попробовать →</a>
+                    </div>
+
+                    <div class="rec-card">
+                        <div class="rec-icon">🌊</div>
+                        <h3>Windsurf</h3>
+                        <p>Agentic IDE с уникальными функциями Cascade AI и ultra-fast autocomplete.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Сложность:</span>
+                                <span class="value">⭐⭐⭐☆☆</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">Free Trial / Paid</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Особенность:</span>
+                                <span class="value">Sub-100ms autocomplete</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Почему Windsurf?</h4>
+                            <ul>
+                                <li>Cascade AI понимает контекст</li>
+                                <li>Memories для долгосрочного контекста</li>
+                                <li>Flow State режим</li>
+                            </ul>
+                        </div>
+                        <a href="https://windsurf.com/" target="_blank" class="btn btn-secondary">Попробовать →</a>
+                    </div>
+
+                    <div class="rec-card">
+                        <div class="rec-icon">🐙</div>
+                        <h3>GitHub Copilot</h3>
+                        <p>Самый популярный AI-ассистент с отличной интеграцией в существующий workflow.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Сложность:</span>
+                                <span class="value">⭐⭐☆☆☆</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">$10/мес</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Популярность:</span>
+                                <span class="value">#1 в мире</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Почему Copilot?</h4>
+                            <ul>
+                                <li>Проверенное качество</li>
+                                <li>Работает везде</li>
+                                <li>Agent Mode недавно добавлен</li>
+                            </ul>
+                        </div>
+                        <a href="https://github.com/features/copilot" target="_blank" class="btn btn-secondary">Попробовать →</a>
+                    </div>
+                </div>
+
+                <div class="intermediate-tips">
+                    <h3>🎯 Как максимально использовать эти инструменты</h3>
+                    <div class="tips-grid">
+                        <div class="tip">
+                            <span class="tip-number">1</span>
+                            <p>Изучите Prompt Engineering — качество промптов определяет качество кода</p>
+                        </div>
+                        <div class="tip">
+                            <span class="tip-number">2</span>
+                            <p>Используйте Agent Mode для рутинных задач (refactoring, tests)</p>
+                        </div>
+                        <div class="tip">
+                            <span class="tip-number">3</span>
+                            <p>Настройте индексацию проекта для лучшего контекста</p>
+                        </div>
+                        <div class="tip">
+                            <span class="tip-number">4</span>
+                            <p>Всегда review сгенерированный код перед коммитом</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced Section -->
+        <section id="advanced" class="section recommendation-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">🚀 Для продвинутых</span>
+                    <h2 class="section-title">Профессиональные инструменты</h2>
+                    <p>Максимальная мощность и контроль для опытных разработчиков</p>
+                </div>
+                
+                <div class="recommendation-cards">
+                    <div class="rec-card primary">
+                        <div class="rec-badge">🥇 Для CLI</div>
+                        <div class="rec-icon">🧠</div>
+                        <h3>Claude Code</h3>
+                        <p>Terminal-native ассистент от Anthropic. Идеальный выбор для тех, кто живёт в терминале.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Сложность:</span>
+                                <span class="value">⭐⭐⭐⭐☆</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">API-based</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Особенность:</span>
+                                <span class="value">Security-first</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Почему Claude Code?</h4>
+                            <ul>
+                                <li>Полная интеграция с Git</li>
+                                <li>Terminal-native workflow</li>
+                                <li>Лучшее понимание сложного кода</li>
+                                <li>Контекстные коммиты</li>
+                            </ul>
+                        </div>
+                        <a href="https://docs.anthropic.com/en/docs/claude-code/overview" target="_blank" class="btn btn-primary">Документация →</a>
+                    </div>
+
+                    <div class="rec-card">
+                        <div class="rec-icon">🔓</div>
+                        <h3>Aider</h3>
+                        <p>Open-source CLI-ассистент для парного программирования с AI.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Сложность:</span>
+                                <span class="value">⭐⭐⭐⭐☆</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">Free</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Особенность:</span>
+                                <span class="value">Open-source</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Почему Aider?</h4>
+                            <ul>
+                                <li>Полный контроль</li>
+                                <li>Любые LLM</li>
+                                <li>Python-based</li>
+                                <li>Активное сообщество</li>
+                            </ul>
+                        </div>
+                        <a href="https://aider.chat/" target="_blank" class="btn btn-secondary">Попробовать →</a>
+                    </div>
+
+                    <div class="rec-card">
+                        <div class="rec-icon">🔌</div>
+                        <h3>Continue</h3>
+                        <p>Open-source extension для VS Code с максимальной кастомизацией.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Сложность:</span>
+                                <span class="value">⭐⭐⭐⭐☆</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">Free</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Особенность:</span>
+                                <span class="value">Self-hosted</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Почему Continue?</h4>
+                            <ul>
+                                <li>Максимальная кастомизация</li>
+                                <li>Любые модели</li>
+                                <li>Self-hosted возможности</li>
+                            </ul>
+                        </div>
+                        <a href="https://www.continue.dev/" target="_blank" class="btn btn-secondary">Попробовать →</a>
+                    </div>
+                </div>
+
+                <div class="advanced-tips">
+                    <h3>🛠️ Продвинутые техники</h3>
+                    <div class="tips-grid">
+                        <div class="tip">
+                            <span class="tip-number">1</span>
+                            <p>Настройте локальные LLM для полной приватности</p>
+                        </div>
+                        <div class="tip">
+                            <span class="tip-number">2</span>
+                            <p>Создавайте собственные промпт-библиотеки для типовых задач</p>
+                        </div>
+                        <div class="tip">
+                            <span class="tip-number">3</span>
+                            <p>Интегрируйте AI в CI/CD пайплайны</p>
+                        </div>
+                        <div class="tip">
+                            <span class="tip-number">4</span>
+                            <p>Участвуйте в open-source development инструментов</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enterprise Section -->
+        <section id="enterprise" class="section recommendation-section alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">🏢 Для Enterprise</span>
+                    <h2 class="section-title">Корпоративные решения</h2>
+                    <p>Безопасные и масштабируемые решения для крупных компаний</p>
+                </div>
+                
+                <div class="recommendation-cards">
+                    <div class="rec-card primary">
+                        <div class="rec-badge">🥇 Максимальная безопасность</div>
+                        <div class="rec-icon">🔵</div>
+                        <h3>Tabnine Enterprise</h3>
+                        <p>Полностью закрытая, organization-aware AI-платформа с self-hosted и air-gapped вариантами.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Безопасность:</span>
+                                <span class="value">⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">Enterprise</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Особенность:</span>
+                                <span class="value">Air-gapped support</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Почему Tabnine?</h4>
+                            <ul>
+                                <li>100% локальная обработка</li>
+                                <li>Self-hosted</li>
+                                <li>Air-gapped среды</li>
+                                <li>GDPR/SOC2 compliance</li>
+                                <li>Organization-aware</li>
+                            </ul>
+                        </div>
+                        <a href="https://www.tabnine.com/" target="_blank" class="btn btn-primary">Связаться с sales →</a>
+                    </div>
+
+                    <div class="rec-card">
+                        <div class="rec-icon">🔍</div>
+                        <h3>Sourcegraph Enterprise</h3>
+                        <p>Code intelligence платформа для больших кодовых баз с AI-ассистентом Cody.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Поиск кода:</span>
+                                <span class="value">⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">Enterprise</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Масштаб:</span>
+                                <span class="value">Любой размер</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Почему Sourcegraph?</h4>
+                            <ul>
+                                <li>Universal code search</li>
+                                <li>Batch changes</li>
+                                <li>Cody AI с полным контекстом</li>
+                                <li>Интеграции (Jira, Slack)</li>
+                            </ul>
+                        </div>
+                        <a href="https://sourcegraph.com/" target="_blank" class="btn btn-secondary">Связаться с sales →</a>
+                    </div>
+
+                    <div class="rec-card">
+                        <div class="rec-icon">💪</div>
+                        <h3>Augment Code</h3>
+                        <p>Enterprise платформа с лучшим контекстом для AI-агентов.</p>
+                        <div class="rec-details">
+                            <div class="detail">
+                                <span class="label">Контекст:</span>
+                                <span class="value">⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Цена:</span>
+                                <span class="value">Enterprise</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Особенность:</span>
+                                <span class="value">Better Context</span>
+                            </div>
+                        </div>
+                        <div class="rec-pros">
+                            <h4>Почему Augment?</h4>
+                            <ul>
+                                <li>Лучший контекст для агентов</li>
+                                <li>Production-ready</li>
+                                <li>Enterprise support</li>
+                            </ul>
+                        </div>
+                        <a href="https://www.augmentcode.com/" target="_blank" class="btn btn-secondary">Связаться с sales →</a>
+                    </div>
+                </div>
+
+                <div class="enterprise-checklist">
+                    <h3>📋 Чеклист для Enterprise внедрения</h3>
+                    <div class="checklist-grid">
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check1">
+                            <label for="check1">Оценка требований к безопасности данных</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check2">
+                            <label for="check2">Выбор between cloud vs self-hosted</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check3">
+                            <label for="check3">Интеграция с существующими CI/CD</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check4">
+                            <label for="check4">Обучение команды разработчиков</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check5">
+                            <label for="check5">Создание внутренних стандартов и гайдлайнов</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check6">
+                            <label for="check6">Пилотный проект перед полным внедрением</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- By Use Case Section -->
+        <section class="section usecase-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">По сценариям</span>
+                    <h2 class="section-title">Рекомендации по сценариям использования</h2>
+                </div>
+                
+                <div class="usecase-grid">
+                    <div class="usecase-card">
+                        <div class="usecase-icon">🎨</div>
+                        <h3>Frontend разработка</h3>
+                        <p>Создание пользовательских интерфейсов и компонентов</p>
+                        <div class="usecase-tools">
+                            <span class="tool-tag">v0</span>
+                            <span class="tool-tag">Cursor</span>
+                            <span class="tool-tag">Lovable</span>
+                        </div>
+                        <p class="usecase-tip">💡 Используйте v0 для быстрой генерации UI, затем дорабатывайте в Cursor</p>
+                    </div>
+
+                    <div class="usecase-card">
+                        <div class="usecase-icon">⚙️</div>
+                        <h3>Backend разработка</h3>
+                        <p>API, базы данных, микросервисы</p>
+                        <div class="usecase-tools">
+                            <span class="tool-tag">Cursor</span>
+                            <span class="tool-tag">Claude Code</span>
+                            <span class="tool-tag">Bolt.new</span>
+                        </div>
+                        <p class="usecase-tip">💡 Claude Code идеален для работы с API и базами данных в терминале</p>
+                    </div>
+
+                    <div class="usecase-card">
+                        <div class="usecase-icon">📱</div>
+                        <h3>Mobile разработка</h3>
+                        <p>iOS и Android приложения</p>
+                        <div class="usecase-tools">
+                            <span class="tool-tag">Glide</span>
+                            <span class="tool-tag">Cursor + Swift</span>
+                            <span class="tool-tag">Xcode AI</span>
+                        </div>
+                        <p class="usecase-tip">💡 Glide для быстрых прототипов, Cursor для нативной разработки</p>
+                    </div>
+
+                    <div class="usecase-card">
+                        <div class="usecase-icon">📊</div>
+                        <h3>Data Engineering</h3>
+                        <p>ETL, пайплайны, аналитика</p>
+                        <div class="usecase-tools">
+                            <span class="tool-tag">Claude Code</span>
+                            <span class="tool-tag">Cursor</span>
+                            <span class="tool-tag">Aider</span>
+                        </div>
+                        <p class="usecase-tip">💡 Claude Code отлично справляется со сложными SQL и Python запросами</p>
+                    </div>
+
+                    <div class="usecase-card">
+                        <div class="usecase-icon">🔧</div>
+                        <h3>DevOps / SRE</h3>
+                        <p>Инфраструктура, CI/CD, мониторинг</p>
+                        <div class="usecase-tools">
+                            <span class="tool-tag">Claude Code</span>
+                            <span class="tool-tag">GitHub Copilot</span>
+                            <span class="tool-tag">Tabnine</span>
+                        </div>
+                        <p class="usecase-tip">💡 Используйте AI для генерации Terraform, Kubernetes manifests</p>
+                    </div>
+
+                    <div class="usecase-card">
+                        <div class="usecase-icon">🔒</div>
+                        <h3>Security / Audit</h3>
+                        <p>Аудит безопасности, compliance</p>
+                        <div class="usecase-tools">
+                            <span class="tool-tag">Tabnine Enterprise</span>
+                            <span class="tool-tag">Sourcegraph</span>
+                            <span class="tool-tag">Snyk AI</span>
+                        </div>
+                        <p class="usecase-tip">💡 Tabnine Enterprise для air-gapped окружений с sensitive данными</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Остались вопросы?</h2>
+                    <p>Изучите наш каталог инструментов или сравните их напрямую</p>
+                    <div class="cta-buttons">
+                        <a href="tools.html" class="btn btn-primary btn-large">Каталог инструментов</a>
+                        <a href="comparison.html" class="btn btn-secondary btn-large">Сравнить</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Vibe Coding Guide</span>
+                    <p>Ваш путеводитель в мире AI-инструментов для разработки</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="tools.html">Инструменты</a></li>
+                        <li><a href="comparison.html">Сравнение</a></li>
+                        <li><a href="recommendations.html">Рекомендации</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Категории</h4>
+                    <ul>
+                        <li><a href="tools.html#ai-ide">AI IDE</a></li>
+                        <li><a href="tools.html#browser-platforms">Browser платформы</a></li>
+                        <li><a href="tools.html#vscode-extensions">VS Code расширения</a></li>
+                        <li><a href="tools.html#enterprise">Enterprise</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Ресурсы</h4>
+                    <ul>
+                        <li><a href="https://docs.cursor.com/" target="_blank">Cursor Docs</a></li>
+                        <li><a href="https://docs.github.com/en/copilot" target="_blank">GitHub Copilot</a></li>
+                        <li><a href="https://www.ycombinator.com/" target="_blank">Y Combinator</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025-2026 Vibe Coding Guide. Все права защищены.</p>
+                <p class="update-info">Статья обновлена: январь 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
